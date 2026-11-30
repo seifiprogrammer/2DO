@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="2DO is a simple and modern to-do list app that helps you manage daily tasks, stay organized, track your progress, and boost productivity."
+    />
+    <meta name="theme-color" content="#693BFA" />
+    <title>2DO | Get things done</title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="assets/favicon/favicon-96x96.png"
+      sizes="96x96"
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="assets/favicon/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="assets/favicon/apple-touch-icon.png"
+    />
+    <meta name="apple-mobile-web-app-title" content="2DO" />
+    <link rel="manifest" href="assets/favicon/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&family=Kanit:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <div class="header">
+          <div class="logo">
+            <img
+              src="assets/images/target-arrow-transparent.webp"
+              alt="target-arrow"
+            />
+            <span class="changa-one-regular-italic">Get things done</span>
+            <img src="assets/images/tick.webp" alt="tick" />
+          </div>
+        </div>
+        <div class="main row">
+          <div class="col-7 tasks changa-one-regular">
+            <div class="topLabel">
+              <span>Tasks</span>
+              <hr />
+              <div class="statusContainer">
+                <div class="com">
+                  Completed:
+                  <span>0</span>
+                </div>
+                <div class="rem">
+                  Remaining:
+                  <span>0</span>
+                </div>
+              </div>
+            </div>
+            <div id="taskContainer"></div>
+          </div>
+          <div class="col-5 addTasks changa-one-regular">
+            <div class="topLabel">
+              <span>Add Tasks</span>
+              <hr />
+            </div>
+            <div class="taskInformation">
+              <label for="taskName">Task Name*</label>
+              <textarea
+                placeholder="Enter task name here..."
+                maxlength="50"
+                id="taskName"
+                rows="2"
+              ></textarea>
+
+              <label for="taskDetails">Task Details*</label>
+              <textarea
+                placeholder="Enter task detail here..."
+                maxlength="300"
+                id="taskDetails"
+                rows="5"
+              ></textarea>
+              <button type="submit" id="submit">Submit</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <div id="modalContainer"></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

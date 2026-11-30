@@ -1,0 +1,226 @@
+* {
+  box-sizing: border-box;
+}
+.kanit-medium {
+  font-family: "Kanit", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+.changa-one-regular {
+  font-family: "Changa One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.changa-one-regular-italic {
+  font-family: "Changa One", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+html,
+body {
+  min-height: 100%;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url("assets/images/background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+main {
+  height: 100vh;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container {
+  overflow: hidden;
+  width: 70%;
+  height: 80%;
+  background: #150f2bd0;
+  border-radius: 15px;
+}
+.header {
+  height: 15%;
+}
+.main {
+  height: 85%;
+  color: #d5c0ff;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+.logo > img:first-of-type {
+  max-height: 100%;
+  object-fit: cover;
+}
+.logo > img:last-of-type {
+  max-height: 10%;
+  object-fit: cover;
+  margin: auto 3px;
+}
+.logo > span {
+  font-size: 20px;
+  font-weight: 100 !important;
+  color: #d5c0ff;
+}
+.tasks {
+  text-align: center;
+}
+.addTasks {
+  text-align: center;
+}
+.taskItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  margin: 25px 0;
+}
+.customCheck {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #8b5cf6;
+  border-radius: 6px;
+  background: #171321;
+  cursor: pointer;
+  position: relative;
+  transition: 0.2s ease;
+}
+.customCheck:checked {
+  background: #8b5cf6;
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.5);
+}
+.customCheck:checked::after {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  left: 6px;
+  top: 2px;
+  transform: rotate(45deg);
+}
+.customCheck:focus-visible {
+  outline: 2px solid #c4b5fd;
+  outline-offset: 3px;
+}
+.taskItems label {
+  color: #f5f0ff;
+  cursor: pointer;
+}
+.deleteBtn {
+  background: transparent;
+  border: none;
+  color: #888;
+  font-size: 25px;
+  font-weight: 300;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+.deleteBtn:hover {
+  color: #ff4d6d;
+  transform: scale(1.2);
+}
+.manageTask {
+  direction: rtl;
+  display: flex;
+  align-items: center;
+}
+.manageDetails {
+  width: 100px;
+  direction: ltr;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.details {
+  background: transparent;
+  border: none;
+  color: #888;
+  font-size: 15px;
+  color: rgb(255, 0, 0);
+  opacity: 0.6;
+  cursor: pointer;
+  font-weight: 100;
+  transition: 0.2s ease;
+}
+.details:hover {
+  transform: scale(1.05);
+  opacity: 0.85;
+}
+.topLabel > span {
+  font-size: 25px;
+}
+.taskInformation {
+  display: grid;
+  padding: 10px;
+}
+.taskInformation label {
+  text-align: left;
+}
+.taskInformation textarea {
+  resize: none;
+  border-radius: 7.5px;
+  border: 2px solid #8b5cf6;
+  background: transparent;
+  padding: 5px;
+  text-align: left;
+  color: #fff;
+}
+#taskDetails {
+  height: 100px;
+}
+.taskInformation textarea {
+  outline: 2px solid transparent;
+  outline-offset: 1px;
+  border: 1px solid #444;
+  transition:
+    outline-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.taskInformation textarea:focus {
+  outline-color: #8b5cf6;
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.2);
+}
+.taskInformation button {
+  height: 50px;
+  background: #44444444;
+  border: 1px solid #444;
+  color: #fff;
+  border-radius: 7.5px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+.taskInformation button:active {
+  transform: scale(0.99) translateY(2px);
+  box-shadow: none;
+}
+.completed {
+  text-decoration: line-through;
+  color: #888;
+  opacity: 0.6;
+  transition: 0.3s ease;
+}
+.statusContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.com {
+  color: rgba(0, 255, 0, 0.75);
+}
+.rem {
+  color: rgba(255, 0, 0, 0.75);
+}
